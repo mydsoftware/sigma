@@ -1,0 +1,1 @@
+<?php get_template_part('template-part/content/product/signle-product-style01/single'); ?>
